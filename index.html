@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FFF2EC">
+  <title>Blush Gallery | Capture • Feel • Remember</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="#home" class="brand">
+      <svg class="brand-icon" viewBox="0 0 60 60" fill="none">
+        <path d="M30 29C18 22 24 10 31 14C38 18 36 24 30 29Z" stroke="currentColor" stroke-width="1.7"/>
+        <path d="M30 29C18 29 15 17 23 16C31 15 33 23 30 29Z" stroke="currentColor" stroke-width="1.7"/>
+        <path d="M30 29C25 17 36 10 40 17C44 24 37 29 30 29Z" stroke="currentColor" stroke-width="1.7"/>
+        <path d="M30 29C40 23 47 32 41 37C35 42 30 35 30 29Z" stroke="currentColor" stroke-width="1.7"/>
+        <path d="M30 29C34 40 24 46 19 39C14 32 23 27 30 29Z" stroke="currentColor" stroke-width="1.7"/>
+        <path d="M30 30C29 40 32 48 39 55" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name">Blush<small>Gallery</small></span>
+    </a>
+
+    <nav class="nav-menu">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#gallery" class="nav-link">Gallery</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <a href="#gallery" class="search-icon" aria-label="Explore gallery">
+      <svg viewBox="0 0 24 24" fill="none">
+        <circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/>
+        <path d="M16 16L21 21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </a>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+      <img src="images/hero.jpg"
+           alt="Beautiful burgundy roses"
+           class="hero-image">
+
+      <div class="hero-content">
+
+        <span class="sparkle sparkle-one">✦</span>
+        <span class="sparkle sparkle-two">✧</span>
+
+        <p class="hero-small">A COLLECTION OF BEAUTIFUL MOMENTS</p>
+
+        <h1>
+          Explore Our
+          <span>Gallery</span>
+        </h1>
+
+        <p class="hero-description">
+          A collection of beautiful moments,<br>
+          captured with elegance.
+        </p>
+
+        <a href="#gallery" class="hero-button">
+          View Gallery <span>→</span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery-section" id="gallery">
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="architecture">Architecture</button>
+        <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+        <button class="filter-btn" data-filter="aesthetic">Aesthetic</button>
+      </div>
+
+      <div class="gallery-grid">
+
+        <!-- NATURE -->
+        <article class="gallery-item" data-category="nature">
+          <img src="images/nature1.jpg" alt="Golden sunset landscape" loading="lazy">
+          <div class="image-overlay"><span>Nature</span><h3>Golden Horizons</h3></div>
+        </article>
+
+        <article class="gallery-item" data-category="nature">
+          <img src="images/nature2.jpg" alt="Green forest" loading="lazy">
+          <div class="image-overlay"><span>Nature</span><h3>Into The Wild</h3></div>
+        </article>
+
+        <article class="gallery-item" data-category="nature">
+          <img src="images/nature3.jpg" alt="Mountain scenery" loading="lazy">
+          <div class="image-overlay"><span>Nature</span><h3>Quiet Escape</h3></div>
+        </article>
+
+        <article class="gallery-item" data-category="nature">
+          <img src="images/nature4.jpg" alt="Beautiful flowers" loading="lazy">
+          <div class="image-overlay"><span>Nature</span><h3>Soft Blooms</h3></div>
+        </article>
+
+        <article class="gallery-item" data-category="nature">
+          <img src="images/nature5.jpg" alt="Lavender field" loading="lazy">
+          <div class="image-overlay"><span>Nature</span><h3>Dreamy Fields</h3></div>
+        </article>
+
+        <article class="gallery-item" data-category="nature">
+          <img src="images/nature6.jpg" alt="Waterfall scenery" loading="lazy">
+          <div class="image-overlay"><span>Nature</span><h3>Hidden Beauty</h3></div>
+        </article>
+
+        <!-- ARCHITECTURE -->
+        <article class="gallery-item" data-category="architecture">
+          <img src="images/architecture1.jpg" alt="European building" loading="lazy">
+          <div class="image-overlay"><span>Architecture</span><h3>European Charm</h3></div>
+        </article>
+
+        <article class="gallery-item" data-category="architecture">
+          <img src="images/architecture2.jpg" alt="Classic architecture" loading="lazy">
+          <div class="image-overlay"><span>Architecture</span><h3>Classic Beauty</h3></div>
+        </article>
+
+        <article class="gallery-item" data-category="architecture">
+          <img src="images/architecture3.jpg" alt="Modern building" loading="lazy">
+          <div class="image-overlay"><span>Architecture</span><h3>Modern Lines</h3></div>
+        </article>
+
+        <article class="gallery-item" data-category="architecture">
+          <img src="images/architecture4.jpg" alt="Old European street" loading="lazy">
+          <div class="image-overlay"><span>Architecture</span><h3>Old Streets</h3></div>
+        </article>
+
+        <article class="gallery-item" data-category="architecture">
+          <img src="images/architecture5.jpg" alt="Historic palace" loading="lazy">
+          <div class="image-overlay"><span>Architecture</span><h3>Timeless Places</h3></div>
+        </article>
+
+        <article class="gallery-item" data-category="architecture">
+          <img src="images/architecture6.jpg" alt="Elegant building details" loading="lazy">
+          <div class="image-overlay"><span>Architecture</span><h3>Quiet Spaces</h3></div>
+        </article>
+
+        <!-- LIFESTYLE -->
+        <article class="gallery-item" data-category="lifestyle">
+          <img src="images/lifestyle1.jpg" alt="Coffee cup" loading="lazy">
+          <div class="image-overlay"><span>Lifestyle</span><h3>Coffee Moments</h3></div>
+        </article>
+
+        <article class="gallery-item" data-category="lifestyle">
+          <img src="images/lifestyle2.jpg" alt="Book and coffee" loading="lazy">
+          <div class="image-overlay"><span>Lifestyle</span><h3>Little Rituals</h3></div>
+        </article>
+
+        <article class="gallery-item" data-category="lifestyle">
+          <img src="images/lifestyle3.jpg" alt="Cozy interior" loading="lazy">
+          <div class="image-overlay"><span>Lifestyle</span><h3>Cozy Corners</h3></div>
+        </article>
+
+        <article class="gallery-item" data-category="lifestyle">
+          <img src="images/lifestyle4.jpg" alt="Slow living" loading="lazy">
+          <div class="image-overlay"><span>Lifestyle</span><h3>Slow Living</h3></div>
+        </article>
+
+        <article class="gallery-item" data-category="lifestyle">
+          <img src="images/lifestyle5.jpg" alt="Morning routine" loading="lazy">
+          <div class="image-overlay"><span>Lifestyle</span><h3>Morning Calm</h3></div>
+        </article>
+
+        <article class="gallery-item" data-category="lifestyle">
+          <img src="images/lifestyle6.jpg" alt="Everyday moments" loading="lazy">
+          <div class="image-overlay"><span>Lifestyle</span><h3>Everyday Magic</h3></div>
+        </article>
+
+        <!-- AESTHETIC -->
+        <article class="gallery-item" data-category="aesthetic">
+          <img src="images/aesthetic1.jpg" alt="Burgundy roses" loading="lazy">
+          <div class="image-overlay"><span>Aesthetic</span><h3>Burgundy Roses</h3></div>
+        </article>
+
+        <article class="gallery-item" data-category="aesthetic">
+          <img src="images/aesthetic2.jpg" alt="Dried flowers" loading="lazy">
+          <div class="image-overlay"><span>Aesthetic</span><h3>Soft Details</h3></div>
+        </article>
+
+        <article class="gallery-item" data-category="aesthetic">
+          <img src="images/aesthetic3.jpg" alt="Pink roses" loading="lazy">
+          <div class="image-overlay"><span>Aesthetic</span><h3>Blush Dreams</h3></div>
+        </article>
+
+        <article class="gallery-item" data-category="aesthetic">
+          <img src="images/aesthetic4.jpg" alt="Floral arrangement" loading="lazy">
+          <div class="image-overlay"><span>Aesthetic</span><h3>Floral Notes</h3></div>
+        </article>
+
+        <article class="gallery-item" data-category="aesthetic">
+          <img src="images/aesthetic5.jpg" alt="Beige aesthetic decor" loading="lazy">
+          <div class="image-overlay"><span>Aesthetic</span><h3>Gentle Tones</h3></div>
+        </article>
+
+        <article class="gallery-item" data-category="aesthetic">
+          <img src="images/aesthetic6.jpg" alt="Romantic flowers" loading="lazy">
+          <div class="image-overlay"><span>Aesthetic</span><h3>Romantic Mood</h3></div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+      <p class="section-label">A LITTLE ABOUT US</p>
+      <h2>Capturing moments.<br><span>Creating memories.</span></h2>
+      <p>
+        Every photograph holds a feeling, a story and a beautiful memory.
+        Welcome to our little collection of inspiration.
+      </p>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+
+    <div class="footer-brand">
+      <a href="#home" class="brand">
+        <svg class="brand-icon" viewBox="0 0 60 60" fill="none">
+          <path d="M30 29C18 22 24 10 31 14C38 18 36 24 30 29Z" stroke="currentColor" stroke-width="1.7"/>
+          <path d="M30 29C18 29 15 17 23 16C31 15 33 23 30 29Z" stroke="currentColor" stroke-width="1.7"/>
+          <path d="M30 29C25 17 36 10 40 17C44 24 37 29 30 29Z" stroke="currentColor" stroke-width="1.7"/>
+          <path d="M30 29C40 23 47 32 41 37C35 42 30 35 30 29Z" stroke="currentColor" stroke-width="1.7"/>
+          <path d="M30 29C34 40 24 46 19 39C14 32 23 27 30 29Z" stroke="currentColor" stroke-width="1.7"/>
+          <path d="M30 30C29 40 32 48 39 55" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-name">Blush<small>Gallery</small></span>
+      </a>
+      <p>Capture · Feel · Remember</p>
+    </div>
+
+    <div class="social-links">
+      <a href="https://instagram.com/" target="_blank" rel="noopener">◎</a>
+      <a href="https://github.com/" target="_blank" rel="noopener">◉</a>
+      <a href="https://linkedin.com/" target="_blank" rel="noopener">in</a>
+    </div>
+
+    <p class="copyright">© 2026 Blush Gallery. All rights reserved.</p>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-modal="true" role="dialog" aria-label="Image preview">
+
+    <button class="close-btn" id="closeBtn" aria-label="Close preview">×</button>
+
+    <button class="lightbox-nav prev-btn" id="prevBtn" aria-label="Previous image">‹</button>
+
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="">
+      <div class="lightbox-caption">
+        <span id="lightboxTitle"></span>
+        <span id="imageCounter"></span>
+      </div>
+    </div>
+
+    <button class="lightbox-nav next-btn" id="nextBtn" aria-label="Next image">›</button>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "C:/Users/Areeba Zaka/Documents/projects/CodeAlpha-Image-Gallery",
+  "configFile": null,
+  "mode": "development",
+  "pid": 808,
+  "startTime": "win32:639339756999837643",
+  "urls": {
+    "local": [
+      "http://127.0.0.1:5173/"
+    ],
+    "network": []
+  }
+}
